@@ -1,42 +1,24 @@
 # Hey there, I'm Joshua 👋
 
-## 🧑‍💻 About Me
+An Electronics and Communication Engineering student who accidentally fell into software development and decided to stay.
 
-I'm an Electronics and Communication Engineering student who somehow opened VS Code one day and thought, "Yeah, I can definitely build software." The debugging journey has been... character building.
+* 🔭 Building AI, productivity, and web development projects.
+* 🌱 Learning React, full-stack development, and how to fix bugs I created 5 minutes ago.
+* 🐍 Python enthusiast, JavaScript learner, and occasional CSS survivor.
+* 🎮 Outside coding: gaming, movies, music, and gym.
 
-* 🔭 Currently building projects involving AI, productivity, and web development.
-* 🌱 Currently learning React, full-stack development, and the ancient art of fixing bugs that I created 5 minutes ago.
-* 💡 Interested in AI, software engineering, electronics, and anything that makes me go "wait, how does this work?"
-* 🤝 Looking to collaborate on cool projects and learn from other developers.
-* 🐍 I write Python, slowly becoming friends with JavaScript, and occasionally fight with CSS.
-* 🎮 When I'm not coding, you'll probably find me gaming, watching movies/series, listening to music, or at the gym pretending I know what I'm doing.
+### 🛠 Tech Stack
 
-## 🛠 Tech I'm Working With
+Python 🐍 • HTML • CSS • JavaScript • React ⚛️ • Git & GitHub
 
-* Python 🐍
-* React ⚛️ (learning)
-* HTML, CSS & JavaScript
-* Electronics & Embedded Systems
-* Git & GitHub (where I commit my mistakes professionally)
+### 🤖 Disclaimer
 
-## 📈 My Current Mission
+Yes, this README was AI-generated. No, the AI didn't write my bugs — those are handcrafted by me.
 
-Turn curiosity 🤔, random 10 PM ideas, and an unreasonable amount of screen time 💻 into useful projects.
+### ⚡ Fun Fact
 
-## 🤖 Disclaimer
+My code works perfectly until someone watches me run it.
 
-Yes, this README was AI-generated. No, the AI did not write my bugs... those are handcrafted by me with love.
-
-## 📫 Reach Me
-
-Feel free to connect with me and talk about tech, games, fitness, movies, or why the code works perfectly until someone watches you run it.
-
-## ⚡ Fun Fact
-
-My code has only two states:
-
-1. It works.
-2. It somehow works, and I'm too scared to touch it.
 
 <!--
 **Joshua33XD/Joshua33XD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
