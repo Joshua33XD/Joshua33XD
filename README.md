@@ -21,7 +21,7 @@ I'm an Electronics and Communication Engineering student who somehow opened VS C
 
 ## 📈 My Current Mission
 
-Turn curiosity 🤔, caffeine ☕, and an unreasonable amount of screen time 💻 into useful projects.
+Turn curiosity 🤔, random 10 PM ideas, and an unreasonable amount of screen time 💻 into useful projects.
 
 ## 🤖 Disclaimer
 
